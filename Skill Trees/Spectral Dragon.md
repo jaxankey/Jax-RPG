@@ -1,4 +1,4 @@
-Before unlocking any of the abilities below, Spectral Dragons must choose one of the [[Spectral Types]].
+Requirements to unlock each skill are indicated in parenthesis (XP cost + unlocked skills). Before unlocking any of the abilities below, Spectral Dragons must choose one of the [[Spectral Types]].
 ### Level 1
 * **Spectral Claw Gauntlets I (1 XP):** 1V conjures two ghostly spectral claw gauntlets (see [[README#Active Equipment]]) for 10 minutes.
 ### Level 2

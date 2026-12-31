@@ -1,3 +1,5 @@
+Requirements to unlock each skill are indicated in parenthesis (XP cost + unlocked skills).
+
 Before unlocking any of the skills below, Spectral Sword Fighters must choose from one of the [[Spectral Types]].
 ### Level 1
 * **Spectral Sword I (1 XP + 1 L1):** 1V conjures a ghostly short sword (see [[README#Active Equipment]]) in your hand, lasting for 1 minute or until dismissed.
