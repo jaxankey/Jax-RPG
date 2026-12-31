@@ -1,0 +1,5 @@
+### Fire Type
+Conjured spectral objects are flaming, producing a 5' aura that reduces incoming cold damage by 1. The fire provides 30' visibility in total darkness, and is easily visible from much further by others. When attacking with Fire Type spectral weapons, critical strikes produce a bright flash of flame, inflicting 1 additional fire damage. The fire does not hurt you, but others in continuous contact with it receive 1 fire damage per round.
+
+### Ice Type
+Conjured spectral objects are icy and appear smokey with surrounding condensation in the air. A slight glow provides 5' of visibility in total darkness, but is only slightly visible to others within a radius of at most 30'. They producing 5' aura that reduces incoming heat damage by 1. When attacking with Ice Type spectral weapons, critical strikes produce a burst of ice shards, inflicting 1 additional piercing and 1 additional cold damage. The ice does not hurt you, but others in continuous contact with it receive 1 cold damage per round.
